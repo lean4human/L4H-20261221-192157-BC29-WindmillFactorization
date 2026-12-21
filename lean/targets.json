@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fa0b9ba11c1c87a172e8deeb7bcd20a93d567e7cf5576185c12c62a86582974d",
-      "source": {
-        "revision": "70359e4e6c2b5b26f74b1dad8b5a55d478b0a323",
-        "path": "README.md",
-        "sha256": "3796cc0f4e912f381cff8671b49fcde424e974043159a1a6b226f07a768201ae",
-        "authors": [
-          "Saieed Akbari",
-          "Mohamad Parsa Elahimanesh",
-          "Bobby Miraftab"
-        ],
-        "locator": "Section five, Further research, item one, printed and PDF page twelve. Last question asking which windmill parameters admit a factorization.",
-        "prior_credit": "Akbari, Elahimanesh and Miraftab record the friendship-graph obstruction and the factorable single-blade examples in §5, item 1. The complete-graph criterion of Maghsoudi, Miraftab and Suda gives the single-blade classification. The pinned Trureturing Lean theorem gives the full equivalence for all admissible windmills."
-      },
       "reading": {
         "en": {
           "statement": "For integers $d\\ge 1$ and $t\\ge 3$, form the windmill graph $W_{d,t}$ from $d$ copies of the complete graph $K_t$ by identifying one vertex of each copy into a single hub. The copies share only the hub. Determine all pairs for which the windmill is factorable in the sense below. Prove the following classification.\n\n$$\nW_{d,t}\\text{ is factorable}\\quad\\Longleftrightarrow\\quad d=1\\ \\text{ and }\\ t\\equiv 1\\pmod{4}.\n$$",
@@ -37,7 +23,45 @@
           "title": "风车图的邻接矩阵分解",
           "value": "这一分类确定了把多个完全图粘在同一个公共顶点上，能否得到单叶片完全图以外的可分解图。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero blades and sizes below three are excluded. A single blade of size three is admissible and fails the arithmetic condition.",
+        "correspondence": {
+          "conclusion": "An ordinary integer adjacency product exists exactly for one blade whose clique size is one modulo four.",
+          "correspondence": "All natural blade counts at least one and clique sizes at least three, using a common labeled vertex set. Both lower bounds precede the equivalence. They govern matrix factorizability and the arithmetic classification together.",
+          "definitions": "The optional vertex is the hub. Each pair selects a blade and a noncentral vertex. The factors are two simple undirected graphs.",
+          "hypotheses": "Both lower bounds precede the equivalence. They govern matrix factorizability and the arithmetic classification together.",
+          "reviewer": "site-review-wzxlf8G7dz-HRD-xyTwDgprIV9K9WuW2URkTIa_yJE4",
+          "scope": "Akbari, Elahimanesh and Miraftab ask for all windmills. The cited Trureturing result supplies the complete classification.",
+          "source_statement": "For integers $d\\ge 1$ and $t\\ge 3$, form the windmill graph $W_{d,t}$ from $d$ copies of the complete graph $K_t$ by identifying one vertex of each copy into a single hub. The copies share only the hub. Determine all pairs for which the windmill is factorable in the sense below. Prove the following classification.\n\n$$\nW_{d,t}\\text{ is factorable}\\quad\\Longleftrightarrow\\quad d=1\\ \\text{ and }\\ t\\equiv 1\\pmod{4}.\n$$"
+        },
+        "dependencies": "Mathlib simple graphs, adjacency matrices and integer multiplication encode a common order of vertices without an extra existence assumption.",
+        "domains": "All natural blade counts at least one and clique sizes at least three, using a common labeled vertex set.",
+        "evidence": {
+          "audit_sha256": "6d86db2e9587fc272478e4f790d18f197b2a72a69e6b5e0c5e5254b03d0f90f1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bb5449bcdf42787df730a2517cc43da7e393937baedb54da1175ed2db1cc80d3"
+        },
+        "nonvacuity": "The single blade on five vertices is a complete graph. It meets both bounds and the arithmetic condition.",
+        "preparer": "site-publication-70359e4e6c2b5b26f74b1dad8b5a55d478b0a323",
+        "reviewer": "site-review-wzxlf8G7dz-HRD-xyTwDgprIV9K9WuW2URkTIa_yJE4",
+        "source_sha256": "3796cc0f4e912f381cff8671b49fcde424e974043159a1a6b226f07a768201ae",
+        "target_digest": "fa0b9ba11c1c87a172e8deeb7bcd20a93d567e7cf5576185c12c62a86582974d"
+      },
+      "source": {
+        "authors": [
+          "Saieed Akbari",
+          "Mohamad Parsa Elahimanesh",
+          "Bobby Miraftab"
+        ],
+        "locator": "Section five, Further research, item one, printed and PDF page twelve. Last question asking which windmill parameters admit a factorization.",
+        "path": "README.md",
+        "prior_credit": "Akbari, Elahimanesh and Miraftab record the friendship-graph obstruction and the factorable single-blade examples in §5, item 1. The complete-graph criterion of Maghsoudi, Miraftab and Suda gives the single-blade classification. The pinned Trureturing Lean theorem gives the full equivalence for all admissible windmills.",
+        "revision": "70359e4e6c2b5b26f74b1dad8b5a55d478b0a323",
+        "sha256": "3796cc0f4e912f381cff8671b49fcde424e974043159a1a6b226f07a768201ae"
+      },
+      "state": "ready",
+      "target_digest": "fa0b9ba11c1c87a172e8deeb7bcd20a93d567e7cf5576185c12c62a86582974d"
     }
   }
 }
